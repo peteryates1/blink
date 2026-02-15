@@ -1,0 +1,25 @@
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name TOP_LEVEL_ENTITY CYC5000LedChaser
+
+# 50 MHz board clock
+set_location_assignment PIN_F14 -to clk_in
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk_in
+
+# LEDs (active-low expected by default HDL config)
+set_location_assignment PIN_P4 -to leds[0]
+set_location_assignment PIN_M4 -to leds[1]
+set_location_assignment PIN_M3 -to leds[2]
+set_location_assignment PIN_N3 -to leds[3]
+set_location_assignment PIN_V2 -to leds[4]
+set_location_assignment PIN_T2 -to leds[5]
+set_location_assignment PIN_L1 -to leds[6]
+set_location_assignment PIN_K1 -to leds[7]
+
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to leds[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to leds[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to leds[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to leds[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to leds[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to leds[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to leds[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to leds[7]

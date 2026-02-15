@@ -1,0 +1,29 @@
+# Scala / sbt
+target/
+project/target/
+project/project/
+project/metals.sbt
+
+# IDE / tooling
+.metals/
+.bloop/
+.vscode/
+
+# Generated HDL
+hw/gen/
+
+# Quartus build artifacts
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/*.rpt
+quartus/*.summary
+quartus/*.smsg
+quartus/*.done
+quartus/*.jdi
+quartus/*.sld
+quartus/*.pin
+quartus/*.sof
+quartus/*.pof
+quartus/*.jic
+quartus/c5_pin_model_dump.txt
