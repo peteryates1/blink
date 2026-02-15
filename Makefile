@@ -12,7 +12,7 @@ QUARTUS_QPF ?= $(QUARTUS_DIR)/$(QUARTUS_REV).qpf
 QUARTUS_QSF ?= $(QUARTUS_DIR)/$(QUARTUS_REV).qsf
 
 GEN_SV ?= hw/gen/CYC5000LedChaser.sv
-SOF ?= $(QUARTUS_DIR)/$(QUARTUS_REV).sof
+SOF ?= $(QUARTUS_DIR)/output_files/$(QUARTUS_REV).sof
 JTAG_CABLE ?= 1
 
 .PHONY: help gen-sv quartus-build program program-only jtag clean
