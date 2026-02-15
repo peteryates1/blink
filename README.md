@@ -75,5 +75,6 @@ $QUARTUS_BIN/quartus_pgm -m jtag -c 1 -o "p;quartus/<board>/output_files/<revisi
 
 ## Notes
 
-- Clock is assumed to be 50 MHz in both board wrappers.
-- `quartus/qmtech-ep4cgx150gx/pins.qsf` is a template; fill real board pin numbers before compile/program.
+- Board clock assumptions:
+  - `cyc5000`: 12 MHz
+  - `qmtech-ep4cgx150gx`: 50 MHz

@@ -7,7 +7,7 @@ object CYC5000Gen {
   def main(args: Array[String]): Unit = {
     SpinalConfig(
       targetDirectory = "hw/gen/cyc5000",
-      defaultClockDomainFrequency = FixedFrequency(50 MHz)
+      defaultClockDomainFrequency = FixedFrequency(12 MHz)
     ).generateSystemVerilog(new CYC5000Top)
   }
 }

@@ -1,4 +1,4 @@
-# 50 MHz board clock
+# 12 MHz board clock
 set_location_assignment PIN_F14 -to clk_in
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk_in
 

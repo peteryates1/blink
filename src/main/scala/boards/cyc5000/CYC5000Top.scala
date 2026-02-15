@@ -22,11 +22,11 @@ class CYC5000Top extends Component {
   private val logic = new ClockingArea(coreClockDomain) {
     val chaser = new LedChaser(
       ledCount = 8,
-      clockFreqHz = 50000000L,
+      clockFreqHz = 12000000L,
       stepMs = 250,
       activeLow = true
     )
   }
 
-  io.leds := logic.chaser.leds
+  io.leds := ~logic.chaser.leds
 }
